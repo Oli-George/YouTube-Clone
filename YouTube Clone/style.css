@@ -1,6 +1,6 @@
 * {
     font-family: 'Times New Roman', Times, serif;
-}
+}  
 
 span {
     font-size: 20px;
@@ -8,9 +8,11 @@ span {
 }
 
 img {
-    width: 40%;
+    max-width: 40%;
     height: 50%;
-    display: absolute;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
 }
 
 nav {
@@ -38,4 +40,9 @@ a::after{
 p {
     font-size: 20px;
     color: #000;
+}
+
+.medium {
+    width: 20%;
+    color: #05287b;
 }
