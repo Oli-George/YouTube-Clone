@@ -6,6 +6,6 @@ YouTube clone Prototype to master the basics of HTML, CSS and JavaScript.
 
 I will be using it to test my HTML/CSS knowledge to make sure everything is still the way I like it, and close the gaps where I am lacking.
 
-Just imagine.
+Just imagine all you could do if you stopped doubting yourself.
 
 #### More
