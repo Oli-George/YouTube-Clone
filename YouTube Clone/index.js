@@ -1,5 +1,5 @@
-const n = "MTH 206";
-let num = 96;
+const n = "MTH 309";
+let num = 97;
 let obj = [];
 
 const print_name = () => {
