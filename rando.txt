@@ -3,7 +3,7 @@ Blugh blugh blugh blugh skritttttttttt
 Rendezvous Rendezvous rendezvous rendezvous Sur le chemin de fer
 
 Discovered Fenwick trees yesterday. Need to come back to these once I'm normslized with CSC 303.
-Today's Leetcode was easyyyyyy again. Learnt an interesting math concept about overlapping circles and rectangles.
+Need a new DSA roadmap. I guess I'll relearn from scratch.
 
 Can never seem to remember type casting when I need to.
 
