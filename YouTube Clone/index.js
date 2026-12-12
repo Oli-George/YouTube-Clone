@@ -3,7 +3,7 @@ let num = 97;
 let obj = [];
 
 const print_name = () => {
-  const name = prompt("What's your name, querido usante?");
+  const name = prompt("What's your name, querido usador?");
   console.log(`Happy to have you here, ${name}!`);
   console.log(`How on Earth did I get a B in ${n}? 😠😡`);
   console.log(
@@ -24,4 +24,4 @@ print_name(rien());
 window.open("www.wikipedia.org", "Test-stuff", "width=500, height=500");
 // Man my ML journey has really taken a hit. I need to get back on track to catch up with Betty.
 
-console.log("Chinatown is chill.");
+console.log("Chinatown is chill. Woul be nice to visit one day");
